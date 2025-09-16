@@ -1,0 +1,13 @@
+{
+  "name": "cosmic-run-shared",
+  "version": "1.0.0",
+  "description": "Tipos TypeScript compartilhados para o jogo Cosmic Run",
+  "main": "index.ts",
+  "types": "index.ts",
+  "scripts": {
+    "build": "tsc"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}
